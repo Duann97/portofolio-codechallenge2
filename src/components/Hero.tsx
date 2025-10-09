@@ -22,7 +22,7 @@ const Hero = () => {
           <div className="absolute inset-0 bg-[url('/space.png')] bg-cover bg-center opacity-30"></div>
           <div className="relative flex flex-col gap-5 w-full max-w-xl mx-auto">
             <h1 className="bg-black px-4 py-2 rounded-3xl mt-8 md:mt-20 text-yellow-500 text-2xl md:text-4xl font-bold shadow-lg">Hi ! Welcome to my Portfolio..</h1>
-            <Image src="public/DSC_9732 a.jpg" height={200} width={200} alt="purwadhika" className="w-32 h-32 md:w-60 md:h-60 rounded-2xl mt-6 md:mt-10 mx-auto" />
+            <Image src="/public/DSC_9732 a.jpg" height={200} width={200} alt="purwadhika" className="w-32 h-32 md:w-60 md:h-60 rounded-2xl mt-6 md:mt-10 mx-auto" />
             <p className="bg-black rounded-3xl bg-gradient-to-br text-yellow-300 mt-6 md:mt-10 text-base md:text-lg font-bold shadow-lg">Follow my journey as I take you through my web and software engineering entourage and put the pieces together</p>
           </div>
         </div>
